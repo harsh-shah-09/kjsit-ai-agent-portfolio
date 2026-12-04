@@ -1,0 +1,702 @@
+[
+  {
+    "review_id": "REV-001",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "The bathroom floor was sticky and the bedsheets had stains. (Stay #1)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-002",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Spotless room! Housekeeping did an amazing job every morning. (Stay #1)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-003",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Found dust on the AC vents and hair in the shower drain. (Stay #1)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-004",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Room was reasonably clean, though the carpet looked a bit worn. (Stay #1)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-005",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The front desk staff was warm, polite, and helped us book a cab. (Stay #1)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-006",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Room service took 55 minutes and the waiter seemed annoyed. (Stay #1)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-007",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Concierge went above and beyond for our anniversary dinner. (Stay #1)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-008",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Called reception twice for towels; nobody answered. Call me at +91 9820112233. (Stay #1)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-009",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The breakfast buffet had fresh dosa, fruit, and great filter coffee. (Stay #1)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-010",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Dinner curry was overly salty and arrived lukewarm. (Stay #1)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-011",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Desserts were fantastic, but the main course portions were tiny. (Stay #1)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-012",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Vegetarian options were very limited at the rooftop restaurant. (Stay #1)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-013",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi kept disconnecting every 10 minutes during my Zoom calls. (Stay #1)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-014",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Fast, reliable Wi-Fi throughout the lobby and 4th-floor rooms. (Stay #1)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-015",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Zero signal in Room 308. Email me at guest.rahul@example.com for details. (Stay #1)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-016",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi is fine for browsing, but too slow for video streaming. (Stay #1)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-017",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Check-in took 40 minutes even though we pre-booked online. (Stay #1)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-018",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Smooth, contactless check-in and accurate invoice at checkout. (Stay #1)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-019",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "They added a mini-bar charge we never used and argued at checkout. (Stay #1)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-020",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Check-in was average; took about 15 minutes during peak hours. (Stay #1)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-021",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "The bathroom floor was sticky and the bedsheets had stains. (Stay #2)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-022",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Spotless room! Housekeeping did an amazing job every morning. (Stay #2)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-023",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Found dust on the AC vents and hair in the shower drain. (Stay #2)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-024",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Room was reasonably clean, though the carpet looked a bit worn. (Stay #2)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-025",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The front desk staff was warm, polite, and helped us book a cab. (Stay #2)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-026",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Room service took 55 minutes and the waiter seemed annoyed. (Stay #2)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-027",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Concierge went above and beyond for our anniversary dinner. (Stay #2)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-028",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Called reception twice for towels; nobody answered. Call me at +91 9820112233. (Stay #2)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-029",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The breakfast buffet had fresh dosa, fruit, and great filter coffee. (Stay #2)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-030",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Dinner curry was overly salty and arrived lukewarm. (Stay #2)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-031",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Desserts were fantastic, but the main course portions were tiny. (Stay #2)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-032",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Vegetarian options were very limited at the rooftop restaurant. (Stay #2)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-033",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi kept disconnecting every 10 minutes during my Zoom calls. (Stay #2)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-034",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Fast, reliable Wi-Fi throughout the lobby and 4th-floor rooms. (Stay #2)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-035",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Zero signal in Room 308. Email me at guest.rahul@example.com for details. (Stay #2)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-036",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi is fine for browsing, but too slow for video streaming. (Stay #2)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-037",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Check-in took 40 minutes even though we pre-booked online. (Stay #2)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-038",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Smooth, contactless check-in and accurate invoice at checkout. (Stay #2)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-039",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "They added a mini-bar charge we never used and argued at checkout. (Stay #2)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-040",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Check-in was average; took about 15 minutes during peak hours. (Stay #2)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-041",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "The bathroom floor was sticky and the bedsheets had stains. (Stay #3)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-042",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Spotless room! Housekeeping did an amazing job every morning. (Stay #3)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-043",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Found dust on the AC vents and hair in the shower drain. (Stay #3)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-044",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Room was reasonably clean, though the carpet looked a bit worn. (Stay #3)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-045",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The front desk staff was warm, polite, and helped us book a cab. (Stay #3)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-046",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Room service took 55 minutes and the waiter seemed annoyed. (Stay #3)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-047",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Concierge went above and beyond for our anniversary dinner. (Stay #3)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-048",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Called reception twice for towels; nobody answered. Call me at +91 9820112233. (Stay #3)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-049",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The breakfast buffet had fresh dosa, fruit, and great filter coffee. (Stay #3)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-050",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Dinner curry was overly salty and arrived lukewarm. (Stay #3)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-051",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Desserts were fantastic, but the main course portions were tiny. (Stay #3)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-052",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Vegetarian options were very limited at the rooftop restaurant. (Stay #3)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-053",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi kept disconnecting every 10 minutes during my Zoom calls. (Stay #3)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-054",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Fast, reliable Wi-Fi throughout the lobby and 4th-floor rooms. (Stay #3)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-055",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Zero signal in Room 308. Email me at guest.rahul@example.com for details. (Stay #3)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-056",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi is fine for browsing, but too slow for video streaming. (Stay #3)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-057",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Check-in took 40 minutes even though we pre-booked online. (Stay #3)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-058",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Smooth, contactless check-in and accurate invoice at checkout. (Stay #3)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-059",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "They added a mini-bar charge we never used and argued at checkout. (Stay #3)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-060",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Check-in was average; took about 15 minutes during peak hours. (Stay #3)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-061",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "The bathroom floor was sticky and the bedsheets had stains. (Stay #4)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-062",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Spotless room! Housekeeping did an amazing job every morning. (Stay #4)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-063",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Found dust on the AC vents and hair in the shower drain. (Stay #4)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-064",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Room was reasonably clean, though the carpet looked a bit worn. (Stay #4)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-065",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The front desk staff was warm, polite, and helped us book a cab. (Stay #4)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-066",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Room service took 55 minutes and the waiter seemed annoyed. (Stay #4)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-067",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Concierge went above and beyond for our anniversary dinner. (Stay #4)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-068",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Called reception twice for towels; nobody answered. Call me at +91 9820112233. (Stay #4)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-069",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The breakfast buffet had fresh dosa, fruit, and great filter coffee. (Stay #4)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-070",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Dinner curry was overly salty and arrived lukewarm. (Stay #4)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-071",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Desserts were fantastic, but the main course portions were tiny. (Stay #4)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-072",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Vegetarian options were very limited at the rooftop restaurant. (Stay #4)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-073",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi kept disconnecting every 10 minutes during my Zoom calls. (Stay #4)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-074",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Fast, reliable Wi-Fi throughout the lobby and 4th-floor rooms. (Stay #4)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-075",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Zero signal in Room 308. Email me at guest.rahul@example.com for details. (Stay #4)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-076",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi is fine for browsing, but too slow for video streaming. (Stay #4)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-077",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Check-in took 40 minutes even though we pre-booked online. (Stay #4)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-078",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Smooth, contactless check-in and accurate invoice at checkout. (Stay #4)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-079",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "They added a mini-bar charge we never used and argued at checkout. (Stay #4)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-080",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Check-in was average; took about 15 minutes during peak hours. (Stay #4)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-081",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "The bathroom floor was sticky and the bedsheets had stains. (Stay #5)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-082",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Spotless room! Housekeeping did an amazing job every morning. (Stay #5)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-083",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Found dust on the AC vents and hair in the shower drain. (Stay #5)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-084",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Room was reasonably clean, though the carpet looked a bit worn. (Stay #5)",
+    "ground_truth_theme": "cleanliness"
+  },
+  {
+    "review_id": "REV-085",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The front desk staff was warm, polite, and helped us book a cab. (Stay #5)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-086",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Room service took 55 minutes and the waiter seemed annoyed. (Stay #5)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-087",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Concierge went above and beyond for our anniversary dinner. (Stay #5)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-088",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Called reception twice for towels; nobody answered. Call me at +91 9820112233. (Stay #5)",
+    "ground_truth_theme": "service"
+  },
+  {
+    "review_id": "REV-089",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "The breakfast buffet had fresh dosa, fruit, and great filter coffee. (Stay #5)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-090",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Dinner curry was overly salty and arrived lukewarm. (Stay #5)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-091",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Desserts were fantastic, but the main course portions were tiny. (Stay #5)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-092",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Vegetarian options were very limited at the rooftop restaurant. (Stay #5)",
+    "ground_truth_theme": "food"
+  },
+  {
+    "review_id": "REV-093",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi kept disconnecting every 10 minutes during my Zoom calls. (Stay #5)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-094",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Fast, reliable Wi-Fi throughout the lobby and 4th-floor rooms. (Stay #5)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-095",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Zero signal in Room 308. Email me at guest.rahul@example.com for details. (Stay #5)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-096",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Wi-Fi is fine for browsing, but too slow for video streaming. (Stay #5)",
+    "ground_truth_theme": "wifi"
+  },
+  {
+    "review_id": "REV-097",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "Check-in took 40 minutes even though we pre-booked online. (Stay #5)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-098",
+    "rating": 5,
+    "source": "public_hotel_reviews",
+    "text": "Smooth, contactless check-in and accurate invoice at checkout. (Stay #5)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-099",
+    "rating": 2,
+    "source": "public_hotel_reviews",
+    "text": "They added a mini-bar charge we never used and argued at checkout. (Stay #5)",
+    "ground_truth_theme": "billing"
+  },
+  {
+    "review_id": "REV-100",
+    "rating": 3,
+    "source": "public_hotel_reviews",
+    "text": "Check-in was average; took about 15 minutes during peak hours. (Stay #5)",
+    "ground_truth_theme": "billing"
+  }
+]
