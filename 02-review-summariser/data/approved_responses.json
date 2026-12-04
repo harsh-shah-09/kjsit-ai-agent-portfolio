@@ -1,0 +1,47 @@
+{
+  "generated_at_utc": "2026-12-04T20:15:14.011061+00:00",
+  "total_reviews_analyzed": 100,
+  "pii_redactions_before_llm": 10,
+  "decisions": [
+    {
+      "theme": "Room Cleanliness",
+      "status": "approved",
+      "ready_to_publish": true,
+      "original_draft": "Thank you for sharing your feedback regarding your room cleanliness. While we are glad to hear that housekeeping met expectations for some of our guests, we sincerely apologize for the oversights you experienced. We take these matters seriously and will reinforce our cleaning protocols to ensure every room is immaculate. We hope to welcome you back for a flawless stay.",
+      "final_response": "Thank you for sharing your feedback regarding your room cleanliness. While we are glad to hear that housekeeping met expectations for some of our guests, we sincerely apologize for the oversights you experienced. We take these matters seriously and will reinforce our cleaning protocols to ensure every room is immaculate. We hope to welcome you back for a flawless stay.",
+      "reviewed_at_utc": "2026-12-04T20:15:44.912649+00:00"
+    },
+    {
+      "theme": "Staff & Service",
+      "status": "approved",
+      "ready_to_publish": true,
+      "original_draft": "Thank you for taking the time to review our service. We are delighted that our front desk and concierge teams provided you with exceptional hospitality, but we are sorry to learn about the delays and communication gaps you encountered with room service and reception. We are addressing this with our team to ensure prompt and attentive service at all times. We look forward to serving you better.",
+      "final_response": "Thank you for taking the time to review our service. We are delighted that our front desk and concierge teams provided you with exceptional hospitality, but we are sorry to learn about the delays and communication gaps you encountered with room service and reception. We are addressing this with our team to ensure prompt and attentive service at all times. We look forward to serving you better.",
+      "reviewed_at_utc": "2026-12-04T20:15:48.408341+00:00"
+    },
+    {
+      "theme": "Food & Dining",
+      "status": "approved",
+      "ready_to_publish": true,
+      "original_draft": "Thank you for your feedback on our dining options. We are glad you enjoyed the breakfast buffet and our dessert selection, but we regret that your main course did not meet your expectations in terms of flavor, temperature, and portion size. We will share your comments with our culinary team to improve our menu variety and quality. We hope to provide you with a much better dining experience soon.",
+      "final_response": "Thank you for your feedback on our dining options. We are glad you enjoyed the breakfast buffet and our dessert selection, but we regret that your main course did not meet your expectations in terms of flavor, temperature, and portion size. We will share your comments with our culinary team to improve our menu variety and quality. We hope to provide you with a much better dining experience soon.",
+      "reviewed_at_utc": "2026-12-04T20:15:50.032367+00:00"
+    },
+    {
+      "theme": "Wi-Fi & Connectivity",
+      "status": "approved",
+      "ready_to_publish": true,
+      "original_draft": "Thank you for sharing your experience regarding our internet connectivity. While our lobby and specific areas offer reliable speeds, we apologize for the disruptions you faced with your connection. Our IT team is currently reviewing network coverage across all guest floors to ensure a stable and seamless experience for all our visitors. We appreciate your patience and hope to host you again.",
+      "final_response": "Thank you for sharing your experience regarding our internet connectivity. While our lobby and specific areas offer reliable speeds, we apologize for the disruptions you faced with your connection. Our IT team is currently reviewing network coverage across all guest floors to ensure a stable and seamless experience for all our visitors. We appreciate your patience and hope to host you again.",
+      "reviewed_at_utc": "2026-12-04T20:15:50.928390+00:00"
+    },
+    {
+      "theme": "Check-in & Billing",
+      "status": "approved",
+      "ready_to_publish": true,
+      "original_draft": "Thank you for your review regarding your arrival and departure process. We are pleased that our check-in and billing were smooth during some visits, but we apologize for the delays and the billing discrepancy you encountered. We are training our staff to streamline arrivals and ensure billing accuracy upon departure. We look forward to welcoming you back for a completely seamless stay.",
+      "final_response": "Thank you for your review regarding your arrival and departure process. We are pleased that our check-in and billing were smooth during some visits, but we apologize for the delays and the billing discrepancy you encountered. We are training our staff to streamline arrivals and ensure billing accuracy upon departure. We look forward to welcoming you back for a completely seamless stay.",
+      "reviewed_at_utc": "2026-12-04T20:15:51.664197+00:00"
+    }
+  ]
+}
