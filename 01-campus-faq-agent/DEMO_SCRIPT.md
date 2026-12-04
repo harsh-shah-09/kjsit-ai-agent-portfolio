@@ -1,0 +1,6 @@
+# 2-Minute Demo Script — Campus FAQ Agent
+
+- **0:00–0:25 (The Problem):** "Hi, I'm Harsh. This is my Campus FAQ Agent built with Gemini. Most AI chatbots guess when they don't know a college policy. My goal was an assistant that only answers from official Computer Engineering department documents and strictly says 'I don't know' otherwise."
+- **0:25–0:55 (Live Demo — In-Scope & Out-of-Scope):** Run `python -m src.cli`. Ask *"What is the minimum attendance for practical labs?"* Show the grounded answer (`80%`) and exact file citation (`attendance_policy.md`). Next, ask *"What is the canteen menu today?"* Show the instant `"I don't know"` refusal.
+- **0:55–1:30 (Architecture & Responsible Use):** Briefly open `src/agent.py` and `shared/pii_scrubber.py`. Explain the two-layer refusal gate (TF-IDF threshold + Pydantic schema) and automatic PII scrubbing before any prompt hits the API.
+- **1:30–2:00 (Evidence of Checking):** Open `evals/eval_report.md` and show the 25-question test results, including prompt-injection and edge-case tests.
