@@ -1,0 +1,56 @@
+{
+  "title": "Expense Spreadsheet Exception Audit",
+  "overall_status": "RED",
+  "summary": "The finance operations inspection of expenses.csv processed 8 total rows with 6 valid rows and 2 corrupt or invalid rows. A total of 6 exceptions were flagged, including 3 high severity issues requiring immediate review.",
+  "total_rows_processed": 8,
+  "total_exceptions_found": 6,
+  "flagged_items": [
+    {
+      "row": 3,
+      "invoice_id": "INV-102",
+      "severity": "MEDIUM",
+      "rule": "OVER_BUDGET",
+      "recommended_action": "Review budget limit compliance for invoice amount."
+    },
+    {
+      "row": 4,
+      "invoice_id": "INV-103",
+      "severity": "HIGH",
+      "rule": "INVALID_AMOUNT",
+      "recommended_action": "Verify and correct negative invoice amount."
+    },
+    {
+      "row": 5,
+      "invoice_id": "INV-104",
+      "severity": "MEDIUM",
+      "rule": "MISSING_VENDOR",
+      "recommended_action": "Update record with valid vendor name."
+    },
+    {
+      "row": 6,
+      "invoice_id": "INV-105",
+      "severity": "HIGH",
+      "rule": "CORRUPT_AMOUNT",
+      "recommended_action": "Replace non-numeric amount with correct numeric value."
+    },
+    {
+      "row": 7,
+      "invoice_id": "INV-101",
+      "severity": "HIGH",
+      "rule": "DUPLICATE_INVOICE",
+      "recommended_action": "Investigate duplicate invoice entry and remove if invalid."
+    },
+    {
+      "row": 9,
+      "invoice_id": "INV-107",
+      "severity": "MEDIUM",
+      "rule": "OVER_BUDGET",
+      "recommended_action": "Review budget limit compliance for invoice amount."
+    }
+  ],
+  "next_steps": [
+    "Address all HIGH severity exceptions immediately.",
+    "Review MEDIUM severity exceptions for budget and vendor compliance.",
+    "Resubmit the corrected expense spreadsheet for verification."
+  ]
+}

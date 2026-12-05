@@ -1,0 +1,9 @@
+invoice_id,date,department,vendor,amount_inr,status
+INV-101,2026-11-01,IT,Dell India,42000,approved
+INV-102,2026-11-02,IT,AWS Cloud Services,68500,pending
+INV-103,2026-11-03,IT,Local Stationery,-1500,approved
+INV-104,2026-11-04,IT,,12000,pending
+INV-105,2026-11-05,IT,Logitech Distributors,not_a_number,pending
+INV-101,2026-11-06,IT,Dell India,42000,approved
+INV-106,2026-11-07,IT,Cisco Networking,18500,approved
+INV-107,2026-11-08,IT,JetBrains Licenses,55000,pending

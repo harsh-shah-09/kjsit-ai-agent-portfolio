@@ -31,3 +31,5 @@ jobs:
           PYTHONPATH=. pytest shared/
           PYTHONPATH=.:01-campus-faq-agent pytest 01-campus-faq-agent/
           PYTHONPATH=.:02-review-summariser pytest 02-review-summariser/
+          PYTHONPATH=.:03-research-brief-generator pytest 03-research-brief-generator/
+          PYTHONPATH=.:04-workflow-automation pytest 04-workflow-automation/
